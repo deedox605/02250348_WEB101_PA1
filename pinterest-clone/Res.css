@@ -1,0 +1,11 @@
+@media (max-width: 1024px) {
+  .pin-grid { column-count: 3; }
+}
+
+@media (max-width: 768px) {
+  .pin-grid { column-count: 2; }
+}
+
+@media (max-width: 480px) {
+  .pin-grid { column-count: 1; }
+}
